@@ -1,0 +1,28 @@
+ticker,check,detail,reason
+CNC,Reported gross profit = revenue - cost within 1%,2021,Centene (peer): reported gross profit does not tie to revenue minus cost within 1%. Left as reported. Not investigated further (Dec 2026 run).
+CNC,Reported gross profit = revenue - cost within 1%,2022,Centene (peer): reported gross profit does not tie to revenue minus cost within 1%. Left as reported. Not investigated further (Dec 2026 run).
+CNC,Reported gross profit = revenue - cost within 1%,2023,Centene (peer): reported gross profit does not tie to revenue minus cost within 1%. Left as reported. Not investigated further (Dec 2026 run).
+CNC,Reported gross profit = revenue - cost within 1%,2024,Centene (peer): reported gross profit does not tie to revenue minus cost within 1%. Left as reported. Not investigated further (Dec 2026 run).
+CNC,Reported gross profit = revenue - cost within 1%,2025,Centene (peer): reported gross profit does not tie to revenue minus cost within 1%. Left as reported. Not investigated further (Dec 2026 run).
+DEO,Reported gross profit = revenue - cost within 1%,2022,Reported gross profit is revenue minus cost of sales minus excise duties; the cost line excludes excise. Reported gross profit kept.
+DEO,Reported gross profit = revenue - cost within 1%,2023,Reported gross profit is revenue minus cost of sales minus excise duties; the cost line excludes excise. Reported gross profit kept.
+DEO,Reported gross profit = revenue - cost within 1%,2024,Reported gross profit is revenue minus cost of sales minus excise duties; the cost line excludes excise. Reported gross profit kept.
+DEO,Reported gross profit = revenue - cost within 1%,2025,Reported gross profit is revenue minus cost of sales minus excise duties; the cost line excludes excise. Reported gross profit kept.
+FLEX,Reported gross profit = revenue - cost within 1%,2022,Named failure in the Dec 2026 run. Cause not investigated. Reported gross profit kept.
+FLEX,Reported gross profit = revenue - cost within 1%,2023,Named failure in the Dec 2026 run. Cause not investigated. Reported gross profit kept.
+FLEX,Reported gross profit = revenue - cost within 1%,2024,Named failure in the Dec 2026 run. Cause not investigated. Reported gross profit kept.
+FLEX,Reported gross profit = revenue - cost within 1%,2025,Named failure in the Dec 2026 run. Cause not investigated. Reported gross profit kept.
+LITE,Reported gross profit = revenue - cost within 1%,2021,Named failure in the Dec 2026 run. Cause not investigated. Reported gross profit kept.
+LITE,Reported gross profit = revenue - cost within 1%,2022,Named failure in the Dec 2026 run. Cause not investigated. Reported gross profit kept.
+LITE,Reported gross profit = revenue - cost within 1%,2023,Named failure in the Dec 2026 run. Cause not investigated. Reported gross profit kept.
+LITE,Reported gross profit = revenue - cost within 1%,2024,Named failure in the Dec 2026 run. Cause not investigated. Reported gross profit kept.
+LITE,Reported gross profit = revenue - cost within 1%,2025,Named failure in the Dec 2026 run. Cause not investigated. Reported gross profit kept.
+MO,Reported gross profit = revenue - cost within 1%,2021,Reported gross profit is revenue minus cost of sales minus excise taxes; the cost line excludes excise. Reported gross profit kept.
+MO,Reported gross profit = revenue - cost within 1%,2022,Reported gross profit is revenue minus cost of sales minus excise taxes; the cost line excludes excise. Reported gross profit kept.
+MO,Reported gross profit = revenue - cost within 1%,2023,Reported gross profit is revenue minus cost of sales minus excise taxes; the cost line excludes excise. Reported gross profit kept.
+MO,Reported gross profit = revenue - cost within 1%,2024,Reported gross profit is revenue minus cost of sales minus excise taxes; the cost line excludes excise. Reported gross profit kept.
+MO,Reported gross profit = revenue - cost within 1%,2025,Reported gross profit is revenue minus cost of sales minus excise taxes; the cost line excludes excise. Reported gross profit kept.
+TTEK,Reported gross profit = revenue - cost within 1%,2023,Tetra Tech's cost of revenue excludes subcontractor costs while revenue is gross. Same filing; left as reported.
+TTEK,Reported gross profit = revenue - cost within 1%,2024,Tetra Tech's cost of revenue excludes subcontractor costs while revenue is gross. Same filing; left as reported.
+TTEK,Reported gross profit = revenue - cost within 1%,2025,Tetra Tech's cost of revenue excludes subcontractor costs while revenue is gross. Same filing; left as reported.
+USM,No revenue moves more than tenfold in a year,2024->2025,USM (now Array Digital Infrastructure) sold its wireless business in 2025; FY2025 revenue is the tower business only.

@@ -1,0 +1,597 @@
+{
+ "SUM": [
+  1621563,
+  "delisted",
+  "Not in SEC ticker file. Summit Materials acquired by Quikrete, Feb 2025. Last annual report: 10-K FY2023 (CIK 1621563)."
+ ],
+ "SEE": [
+  1012100,
+  "delisted",
+  "Not in SEC ticker file. Sealed Air taken private by CD&R, 2026. Last annual report: 10-K FY2025."
+ ],
+ "ARD": [
+  null,
+  "no_sec_filings",
+  "ARD was Ardagh Group S.A. (NYSE), taken private; no current SEC annual report. Ardagh Metal Packaging (AMBP, CIK 1845097) is a separate company and was not substituted."
+ ],
+ "BERY": [
+  1378992,
+  "delisted",
+  "Not in SEC ticker file. Berry Global acquired by Amcor (AMCR), closed Apr 30 2025. Last annual report: 10-K FY2024 (Sept 2024 year end)."
+ ],
+ "WRK": [
+  1732845,
+  "delisted",
+  "Not in SEC ticker file. WestRock merged with Smurfit Kappa into Smurfit Westrock (SW), July 2024. Last annual report: 10-K FY2023 (Sept 2023 year end). Successor not substituted."
+ ],
+ "X": [
+  1163302,
+  "delisted",
+  "Not in SEC ticker file. U.S. Steel acquired by Nippon Steel, June 2025. Last annual report: 10-K FY2024."
+ ],
+ "NHYDY": [
+  null,
+  "no_sec_filings",
+  "Norsk Hydro ADR. SEC holds no annual report (10-K, 20-F or 40-F) under this ticker. Not scored."
+ ],
+ "MERC": [
+  1333274,
+  "us_filer",
+  "Not in SEC ticker file (Mercer filed Chapter 11 in Nov 2026; SEC lists MERCQ). Used CIK 1333274. Last annual report: 10-K FY2025."
+ ],
+ "RFP": [
+  1393066,
+  "delisted",
+  "Not in SEC ticker file. Resolute Forest Products acquired by Paper Excellence, Mar 2023. Last annual report: 10-K FY2021."
+ ],
+ "GLT": [
+  41719,
+  "renamed",
+  "Glatfelter is now Magnera Corp (MAGN), same CIK 41719. Business changed after the Nov 2024 combination with Berry nonwovens; history kept under the same CIK."
+ ],
+ "PCH": [
+  1338749,
+  "delisted",
+  "Not in SEC ticker file. PotlatchDeltic merged with Rayonier (RYN), closed Jan 30 2026. Last annual report: 10-K FY2024."
+ ],
+ "EADSY": [
+  null,
+  "no_sec_filings",
+  "Airbus ADR. Airbus is not an SEC annual-report filer (no 10-K, 20-F or 40-F). Not scored."
+ ],
+ "RR.L": [
+  null,
+  "no_sec_filings",
+  "Rolls-Royce Holdings, London listing. Not an SEC annual-report filer. Not scored."
+ ],
+ "SAF.PA": [
+  null,
+  "no_sec_filings",
+  "Safran, Euronext Paris listing. Not an SEC annual-report filer. Not scored."
+ ],
+ "Schneider": [
+  null,
+  "no_sec_filings",
+  "Schneider Electric, Euronext Paris listing (ticker field holds a name, not a symbol). Not an SEC annual-report filer. Not scored."
+ ],
+ "FBHS": [
+  1519751,
+  "renamed",
+  "Fortune Brands Home & Security is now Fortune Brands Innovations (FBIN), same CIK 1519751. History kept."
+ ],
+ "BECN": [
+  1124941,
+  "delisted",
+  "Not in SEC ticker file. Beacon Roofing Supply acquired by QXO, Apr 2025 (CIK now QXO Building Products). Last annual report: 10-K FY2024."
+ ],
+ "DOOR": [
+  893691,
+  "delisted",
+  "Not in SEC ticker file. Masonite acquired by Owens Corning (OC), May 2024. Last annual report: 10-K FY2023."
+ ],
+ "GMS": [
+  1600438,
+  "delisted",
+  "Not in SEC ticker file. GMS acquired by Home Depot (SRS Distribution), closed Sept 2025. Last annual report: 10-K FY2024 (April 2025 year end)."
+ ],
+ "PGTI": [
+  1354327,
+  "delisted",
+  "Not in SEC ticker file. PGT Innovations acquired by MITER Brands, Jan 2024. Last annual report: 10-K FY2023."
+ ],
+ "ABB": [
+  1091587,
+  "delisted",
+  "Not in SEC ticker file. ABB delisted its ADRs from the NYSE in 2023 and deregistered with the SEC in 2024. Last annual report: 20-F FY2023."
+ ],
+ "SIEGY": [
+  null,
+  "no_sec_filings",
+  "Siemens AG ADR. Siemens is not an SEC annual-report filer. Not scored."
+ ],
+ "AHT.L": [
+  null,
+  "no_sec_filings",
+  "Ashtead Group, London listing. Not an SEC annual-report filer. Not scored."
+ ],
+ "LOOMIS": [
+  null,
+  "no_sec_filings",
+  "Loomis AB, Stockholm listing (ticker field holds a name, not a symbol). Not an SEC annual-report filer. Not scored."
+ ],
+ "PROG": [
+  null,
+  "no_sec_filings",
+  "Ambiguous ticker with no match in SEC ticker file (PROG Holdings trades as PRG; Progressive Waste Solutions was acquired in 2016). Nothing substituted. Not scored."
+ ],
+ "HEES": [
+  1339605,
+  "delisted",
+  "Not in SEC ticker file. H&E Equipment Services acquired by Herc Holdings (HRI), 2025. Last annual report: 10-K FY2024."
+ ],
+ "MSC": [
+  1003078,
+  "us_filer",
+  "Peer-file ticker MSC. SEC ticker MSC maps to Studio City International Holdings (a Macau casino resort that files 20-F). The industry and peers fit MSC Industrial Direct (NYSE: MSM), so CIK 1003078 was used. Flagged as an assumption in the run report."
+ ],
+ "ASGN": [
+  890564,
+  "renamed",
+  "ASGN Inc is now Everforth Inc (EFOR), same CIK 890564. History kept."
+ ],
+ "HA": [
+  1172222,
+  "delisted",
+  "Not in SEC ticker file. Hawaiian Holdings acquired by Alaska Air (ALK), Sept 2024. Last annual report: 10-K FY2023."
+ ],
+ "SAVE": [
+  1498710,
+  "renamed",
+  "Spirit Airlines emerged from bankruptcy as Spirit Aviation Holdings, Inc. (same CIK 1498710); the SAVE ticker is no longer in the SEC ticker file. History kept."
+ ],
+ "EGLE": [
+  1322439,
+  "delisted",
+  "Not in SEC ticker file. Eagle Bulk Shipping acquired by Star Bulk (SBLK), Apr 2024. Last annual report: 10-K FY2023."
+ ],
+ "GOGL": [
+  1029145,
+  "delisted",
+  "Not in SEC ticker file. Golden Ocean Group (20-F filer) merged into CMB.TECH, 2025. Last annual report found: 20-F FY2024."
+ ],
+ "TNP": [
+  1166663,
+  "renamed",
+  "Tsakos Energy Navigation now trades under TEN (same CIK 1166663); the peer file ticker TNP is the old symbol. 20-F filer, history kept."
+ ],
+ "DHLGY": [
+  null,
+  "no_sec_filings",
+  "DHL Group ADR. Not an SEC annual-report filer. Not scored."
+ ],
+ "DSV": [
+  null,
+  "no_sec_filings",
+  "DSV A/S, Copenhagen listing. Not an SEC annual-report filer. Not scored."
+ ],
+ "KUEHNE": [
+  null,
+  "no_sec_filings",
+  "Kuehne+Nagel, Swiss listing (ticker field holds a name). Not an SEC annual-report filer. Not scored."
+ ],
+ "HLAG": [
+  null,
+  "no_sec_filings",
+  "Hapag-Lloyd, German listing. Not an SEC annual-report filer. Not scored."
+ ],
+ "MAERSK": [
+  null,
+  "no_sec_filings",
+  "A.P. Moller-Maersk, Copenhagen listing. Not an SEC annual-report filer. Not scored."
+ ],
+ "GOL": [
+  null,
+  "no_sec_filings",
+  "Gol Linhas Aereas Inteligentes (Brazil). No SEC annual report found under the SEC company index (ADS delisted after its 2024 Chapter 11 filing). Not scored."
+ ],
+ "AXL": [
+  1062231,
+  "renamed",
+  "American Axle & Manufacturing is now Dauch Corp (DCH) after the Dowlais acquisition, same CIK 1062231. History kept."
+ ],
+ "LEG": [
+  58492,
+  "delisted",
+  "Not in SEC ticker file. Leggett & Platt acquired by Somnigroup (SGI), 2026. Last annual report: 10-K FY2025."
+ ],
+ "SNBR": [
+  827187,
+  "delisted",
+  "Sleep Number filed Chapter 11 in 2026 (now SNBRQ) and agreed a sale to Sleep Country Canada; not in SEC ticker file under SNBR. Last annual report: 10-K FY2025 (Jan 3, 2026)."
+ ],
+ "TPX": [
+  1206264,
+  "renamed",
+  "Tempur Sealy International is now Somnigroup International (SGI), same CIK 1206264. Business changed after the Mattress Firm acquisition (Feb 2025). History kept."
+ ],
+ "DOOO": [
+  1748797,
+  "renamed",
+  "BRP Inc. now trades as DOO (same CIK 1748797); the peer file ticker DOOO is the old symbol. 40-F filer, January year end. History kept."
+ ],
+ "NLS": [
+  1078207,
+  "delisted",
+  "Not in SEC ticker file. Nautilus (BowFlex Inc.) filed Chapter 11 in 2024 and sold its assets. Last annual report: 10-K for the year ended March 2024."
+ ],
+ "SPIN": [
+  null,
+  "no_sec_filings",
+  "Ambiguous ticker with no SEC match; likely Spin Master (Toronto, TOY), which is not an SEC annual-report filer. Nothing substituted. Not scored."
+ ],
+ "ELUXY": [
+  null,
+  "no_sec_filings",
+  "Electrolux ADR. Not an SEC annual-report filer. Not scored."
+ ],
+ "MBGYY": [
+  null,
+  "no_sec_filings",
+  "Mercedes-Benz Group ADR. Not an SEC annual-report filer. Not scored."
+ ],
+ "POAHY": [
+  null,
+  "no_sec_filings",
+  "Porsche Automobil Holding ADR. Not an SEC annual-report filer. Not scored."
+ ],
+ "AML.L": [
+  null,
+  "no_sec_filings",
+  "Aston Martin Lagonda, London listing. Not an SEC annual-report filer. Not scored."
+ ],
+ "GPS": [
+  39911,
+  "renamed",
+  "Gap Inc now trades as GAP; peer-file ticker GPS. Same CIK 39911, history kept."
+ ],
+ "HBI": [
+  1359841,
+  "delisted",
+  "Not in SEC ticker file. Hanesbrands acquired by Gildan Activewear, closed Dec 2025. Last annual report: 10-K FY2024."
+ ],
+ "SKX": [
+  1065837,
+  "delisted",
+  "Not in SEC ticker file. Skechers taken private by 3G Capital, 2025. Last annual report: 10-K FY2024."
+ ],
+ "ATGE": [
+  730464,
+  "renamed",
+  "Adtalem Global Education is now Covista Inc (CVSA), same CIK 730464. History kept."
+ ],
+ "HI": [
+  1417398,
+  "delisted",
+  "Not in SEC ticker file. Hillenbrand taken private by Lone Star, 2026. Last annual report: 10-K FY2025 (Sep 2025)."
+ ],
+ "UDMY": [
+  1607939,
+  "delisted",
+  "Not in SEC ticker file. Udemy merged into Coursera, 2026. Last annual report: 10-K FY2025."
+ ],
+ "LESL": [
+  1821806,
+  "delisted",
+  "Ticker now LESLQ (chapter 11). Leslie's, Inc. CIK 1821806, last annual report 10-K FY2025 (Oct 2025)."
+ ],
+ "JWN": [
+  72333,
+  "delisted",
+  "Not in SEC ticker file. Nordstrom taken private by Nordstrom family and Liverpool, 2025. Last annual report: 10-K FY2024 (Feb 2025)."
+ ],
+ "POSH": [
+  1825480,
+  "delisted",
+  "Not in SEC ticker file. Poshmark acquired by Naver, Jan 2023. Last annual report: 10-K FY2021."
+ ],
+ "ADDYY": [
+  null,
+  "no_sec_filings",
+  "Adidas AG ADR is unsponsored and Adidas files no annual report with the SEC. Unscored."
+ ],
+ "STRD": [
+  1157408,
+  "us_filer",
+  "Peer-file ticker STRD. SEC ticker STRD maps to Strategy Inc preferred stock. The industry and peers (LOPE, ATGE, CHGG) fit Stride Inc (NYSE: LRN), so CIK 1157408 was used. Flagged as an assumption."
+ ],
+ "CONN": [
+  1223389,
+  "delisted",
+  "Not in SEC ticker file. Conn's filed chapter 11 in 2024. Last annual report: 10-K FY2023 (Jan 2024)."
+ ],
+ "BIG": [
+  768835,
+  "delisted",
+  "Not in SEC ticker file. Big Lots filed chapter 11 in 2024. Last annual report: 10-K FY2023 (Feb 2024)."
+ ],
+ "K": [
+  55067,
+  "delisted",
+  "Not in SEC ticker file. Kellanova acquired by Mars, closed Dec 2025. Last annual report: 10-K FY2024."
+ ],
+ "SAFM": [
+  812128,
+  "delisted",
+  "Not in SEC ticker file. Sanderson Farms acquired by Cargill and Continental Grain, 2022. Last annual report: 10-K FY2021 (Oct 2021)."
+ ],
+ "VGR": [
+  59440,
+  "delisted",
+  "Not in SEC ticker file. Vector Group acquired by Japan Tobacco, Oct 2024. Last annual report: 10-K FY2023."
+ ],
+ "PYX": [
+  939930,
+  "renamed",
+  "Pyxus International now trades as PYYX, same CIK 939930. History kept."
+ ],
+ "IMBBY": [
+  null,
+  "no_sec_filings",
+  "Imperial Brands ADR. Imperial Brands is not an SEC annual-report filer. Not scored."
+ ],
+ "KVUE": [
+  1944048,
+  "us_filer",
+  "Not in SEC ticker file (Kimberly-Clark acquisition pending/closed). Kenvue CIK 1944048. Latest annual report: 10-K FY2025 (Dec 2025)."
+ ],
+ "OLPX": [
+  1868726,
+  "us_filer",
+  "Not in SEC ticker file (taken over 2026). Olaplex CIK 1868726. Latest annual report: 10-K FY2025."
+ ],
+ "WBA": [
+  1618921,
+  "delisted",
+  "Not in SEC ticker file. Walgreens Boots Alliance taken private by Sycamore Partners, Aug 2025. Last annual report: 10-K FY2024 (Aug 2024)."
+ ],
+ "LRLCY": [
+  null,
+  "no_sec_filings",
+  "L'Oreal ADR. L'Oreal is not an SEC annual-report filer. Not scored."
+ ],
+ "SIMP": [
+  1948697,
+  "foreign_filer",
+  "Peer-file ticker SIMP maps to Simpple Ltd (Israel, files 20-F). Delisted or not in SEC ticker file; CIK 1948697."
+ ],
+ "ICU": [
+  883984,
+  "us_filer",
+  "Peer-file ticker ICU. SEC ticker ICU maps to SeaStar Medical. The industry and peers (BAX, BDX, FMS) fit ICU Medical (ICUI), so CIK 883984 was used. Flagged as an assumption."
+ ],
+ "PKI": [
+  31791,
+  "renamed",
+  "PerkinElmer is now Revvity (RVTY), same CIK 31791. History kept."
+ ],
+ "FI": [
+  798354,
+  "renamed",
+  "Fiserv ticker is now FISV (was FI), same CIK 798354. History kept."
+ ],
+ "SQ": [
+  1512673,
+  "renamed",
+  "Block, Inc. ticker is now XYZ (was SQ), same CIK 1512673. History kept."
+ ],
+ "ADYEN": [
+  null,
+  "no_sec_filings",
+  "Adyen N.V. is not an SEC annual-report filer. Not scored."
+ ],
+ "DFS": [
+  1393612,
+  "delisted",
+  "Not in SEC ticker file. Discover Financial acquired by Capital One, May 2025. Last annual report: 10-K FY2024."
+ ],
+ "JHG": [
+  1274173,
+  "delisted",
+  "Not in SEC ticker file. Janus Henderson Group, taken private 2026. Last annual report: 10-K FY2025."
+ ],
+ "COOP": [
+  933136,
+  "delisted",
+  "Not in SEC ticker file. Mr. Cooper Group acquired by Rocket, Oct 2025 (SEC entity now named Maverick Merger Sub 2). Last annual report: 10-K FY2024."
+ ],
+ "TWO": [
+  1465740,
+  "renamed",
+  "Two Harbors now trades as TWOD, same CIK 1465740. History kept."
+ ],
+ "JNPR": [
+  1043604,
+  "delisted",
+  "Not in SEC ticker file. Juniper Networks acquired by HPE, July 2025. Last annual report: 10-K FY2024."
+ ],
+ "IIVI": [
+  820318,
+  "renamed",
+  "II-VI is now Coherent Corp (COHR), same CIK 820318. History kept."
+ ],
+ "INFN": [
+  1138639,
+  "delisted",
+  "Not in SEC ticker file. Infinera acquired by Nokia, Feb 2025. Last annual report: 10-K FY2024."
+ ],
+ "PSTG": [
+  1474432,
+  "renamed",
+  "Pure Storage is now Everpure, Inc. (ticker P), same CIK 1474432. History kept."
+ ],
+ "QRVO": [
+  1604778,
+  "delisted",
+  "Not in SEC ticker file. Qorvo merged with Skyworks, 2026. Last annual report: 10-K FY2026 (Mar 2026)."
+ ],
+ "SSNLF": [
+  null,
+  "no_sec_filings",
+  "Samsung Electronics is not an SEC annual-report filer. Not scored."
+ ],
+ "FYBR": [
+  20520,
+  "delisted",
+  "Not in SEC ticker file. Frontier Communications acquired by Verizon. Last annual report: 10-K FY2024."
+ ],
+ "CNSL": [
+  1304421,
+  "delisted",
+  "Not in SEC ticker file. Consolidated Communications taken private, 2025. Last annual report: 10-K FY2023."
+ ],
+ "DISH": [
+  1001082,
+  "delisted",
+  "Not in SEC ticker file. DISH Network merged into EchoStar (SATS), Dec 2023; DISH Network Corp still files. Last annual report: 10-K FY2024."
+ ],
+ "TEF": [
+  814052,
+  "foreign_filer",
+  "Not in SEC ticker file. Telefonica left the NYSE (tickers now TEFOF, TELFY); files 20-F. Last annual report: 20-F FY2024."
+ ],
+ "USM": [
+  821130,
+  "renamed",
+  "United States Cellular is now Array Digital Infrastructure (AD) after selling wireless operations to T-Mobile, 2025. Same CIK 821130; business changed."
+ ],
+ "ORAN": [
+  1038143,
+  "foreign_filer",
+  "Not in SEC ticker file. Orange left the NYSE (ticker now ORANY); last 20-F is FY2023."
+ ],
+ "IPG": [
+  51644,
+  "delisted",
+  "Not in SEC ticker file. Interpublic acquired by Omnicom, Nov 2025. Last annual report: 10-K FY2024."
+ ],
+ "WBD": [
+  1437107,
+  "delisted",
+  "Not in SEC ticker file. Warner Bros. Discovery, acquired 2026. Last annual report: 10-K FY2025."
+ ],
+ "LGF.A": [
+  929351,
+  "renamed",
+  "Lions Gate Entertainment Corp is now Starz Entertainment (STRZ) after the 2025 separation of Lionsgate Studios. Same CIK 929351; business changed."
+ ],
+ "TGNA": [
+  39899,
+  "delisted",
+  "Not in SEC ticker file. TEGNA acquired by Nexstar, 2026. Last annual report: 10-K FY2025."
+ ],
+ "EA": [
+  712515,
+  "delisted",
+  "Not in SEC ticker file. Electronic Arts taken private, 2026. Last annual report: 10-K FY2026 (Mar 2026)."
+ ],
+ "EDR": [
+  1766363,
+  "delisted",
+  "Not in SEC ticker file. Endeavor taken private by Silver Lake, Mar 2025. Last annual report: 10-K FY2024."
+ ],
+ "ROKU": [
+  1428439,
+  "us_filer",
+  "Missing from the SEC ticker file copy used; Roku CIK 1428439 taken from SEC submissions (ticker ROKU)."
+ ],
+ "IAC": [
+  1800227,
+  "renamed",
+  "IAC Inc. is now People Inc (PPLI), same CIK 1800227. History kept."
+ ],
+ "PUBGY": [
+  null,
+  "no_sec_filings",
+  "Publicis Groupe is not an SEC annual-report filer. Not scored."
+ ],
+ "PARA": [
+  813828,
+  "delisted",
+  "Peer-file ticker PARA. SEC ticker PARA now maps to Banzai International. Paramount Global (CIK 813828) merged with Skydance in Aug 2025; successor Paramount Skydance (PSKY, CIK 2041610) is not stitched in. Last annual report: 10-K FY2024."
+ ],
+ "SATS": [
+  1415404,
+  "renamed",
+  "Peer-file ticker SATS. SEC ticker SATS now maps to another company. EchoStar Corp now trades as ECHO, CIK 1415404. History kept."
+ ],
+ "SJW": [
+  766829,
+  "renamed",
+  "SJW Group is now H2O America (HTO), same CIK 766829. History kept."
+ ],
+ "AES": [
+  874761,
+  "us_filer",
+  "Missing from the SEC ticker file copy used; AES Corp CIK 874761 taken from SEC submissions (ticker AES)."
+ ],
+ "NOVA": [
+  1772695,
+  "delisted",
+  "Not in SEC ticker file. Sunnova Energy filed chapter 11 in 2025. Last annual report: 10-K FY2024."
+ ],
+ "LXP": [
+  910108,
+  "us_filer",
+  "Missing from the SEC ticker file copy used; LXP Industrial Trust CIK 910108 taken from SEC submissions."
+ ],
+ "INDL": [
+  1037390,
+  "delisted",
+  "Not in SEC ticker file. INDUS Realty Trust taken private, 2023. Last annual report: 10-K FY2022."
+ ],
+ "PLYM": [
+  1515816,
+  "delisted",
+  "Not in SEC ticker file. Plymouth Industrial REIT taken private. Last annual report: 10-K FY2024."
+ ],
+ "PEAK": [
+  765880,
+  "renamed",
+  "Healthpeak Properties now trades as DOC (was PEAK), same CIK 765880. History kept."
+ ],
+ "MPW": [
+  1287865,
+  "renamed",
+  "Medical Properties Trust now trades as MPT (was MPW), same CIK 1287865. History kept."
+ ],
+ "GMRE": [
+  1533615,
+  "renamed",
+  "Global Medical REIT is now Chiron Real Estate Inc. (XRN), same CIK 1533615. History kept."
+ ],
+ "AVB": [
+  915912,
+  "us_filer",
+  "Missing from the SEC ticker file copy used; AvalonBay Communities CIK 915912 taken from SEC submissions. Latest annual report: 10-K FY2025."
+ ],
+ "EQR": [
+  906107,
+  "renamed",
+  "Equity Residential is now named Vivmark Residential (VMRK) in SEC data, same CIK 906107. History kept."
+ ],
+ "ROIC": [
+  1407623,
+  "delisted",
+  "Not in SEC ticker file. Retail Opportunity Investments acquired by Blackstone, Feb 2025. Last annual report: 10-K FY2023."
+ ],
+ "NSA": [
+  1618563,
+  "delisted",
+  "Not in SEC ticker file. National Storage Affiliates Trust. Latest annual report: 10-K FY2025."
+ ],
+ "RDFN": [
+  1382821,
+  "delisted",
+  "Not in SEC ticker file. Redfin acquired by Rocket Companies, July 2025. Last annual report: 10-K FY2024."
+ ]
+}
