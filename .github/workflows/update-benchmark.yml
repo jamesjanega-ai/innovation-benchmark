@@ -1,0 +1,140 @@
+# Update the Innovation Economics benchmark and publish it to GitHub Pages.
+# Start it by hand: Actions tab > "Update innovation benchmark" > Run workflow.
+name: Update innovation benchmark
+
+on:
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: "Which annual reports to read"
+        type: choice
+        default: "Pilot - ten companies"
+        options:
+          - "Pilot - ten companies"
+          - "Full roster"
+          - "Rebuild only - read no reports"
+      refresh_facts:
+        description: "Pull the financial data again from the SEC"
+        type: boolean
+        default: false
+      latest_fy:
+        description: "Latest fiscal year (the run scores this year and the four before it)"
+        type: string
+        default: "2025"
+  # To run on a schedule, remove the two "#" marks below. This example runs at 09:00 UTC on the 15th of each month.
+  # schedule:
+  #   - cron: "0 9 15 * *"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: innovation-benchmark
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      APPROVED_ROWS_URL: ${{ secrets.APPROVED_ROWS_URL }}
+      SCOPE: "${{ inputs.scope || 'Rebuild only - read no reports' }}"
+      REFRESH_FACTS: "${{ inputs.refresh_facts || false }}"
+      LATEST_FY: "${{ inputs.latest_fy || '2025' }}"
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Restore the stored SEC data
+        uses: actions/cache@v5
+        with:
+          path: |
+            cache/sec
+            cache/text
+            cache/text_raw
+          key: innovation-sec-${{ github.run_id }}
+          restore-keys: |
+            innovation-sec-
+
+      - name: Restore the scan results from the published site, if GitHub cleared its store
+        run: |
+          if [ -z "$(ls -A cache/text 2>/dev/null)" ]; then
+            SITE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
+            if curl -fsSL "$SITE/scan_cache.zip" -o /tmp/scan_cache.zip; then
+              mkdir -p cache/text
+              unzip -q -o -j /tmp/scan_cache.zip '*.json' -d cache/text
+              echo "Restored $(ls cache/text | wc -l) scan results from the site."
+            else
+              echo "No stored scan results on the site."
+            fi
+          fi
+
+      - name: Check the SEC contact
+        run: |
+          if [ -z "$SEC_USER_AGENT" ]; then
+            echo "::error::Add the repository secret SEC_USER_AGENT (your organisation and e-mail address)."
+            exit 1
+          fi
+
+      - name: Read the approved rows from the review sheet
+        run: python innovation_pipeline.py approved
+
+      - name: Test the scanner
+        run: python tests/test_scanner.py
+
+      - name: Read the annual reports
+        run: |
+          case "$SCOPE" in
+            Pilot*) python innovation_pipeline.py text --tickers LLY,DE,NEE,PGR,GOOGL,ETN,JPM,NVO,PLD,NVDA ;;
+            Full*)  python innovation_pipeline.py text ;;
+            *)      echo "No annual reports read in this run." ;;
+          esac
+
+      - name: Score, check and build the site
+        run: |
+          python innovation_pipeline.py build
+          python verify_csv.py innovation_benchmark.csv | tee verify.log
+          tail -n 1 verify.log | grep -q "ERRORS: none"
+          python innovation_pipeline.py site
+          python innovation_pipeline.py publish
+
+      - name: Write the run summary
+        if: always()
+        run: |
+          {
+            echo "## Innovation benchmark run"
+            echo "Scope: $SCOPE. Latest fiscal year: $LATEST_FY."
+            echo ""
+            if [ -f public/last_run.json ]; then echo '```'; cat public/last_run.json; echo '```'; fi
+            for f in text_run_*.log; do
+              [ -f "$f" ] || continue
+              echo "### Annual-report reading log: last lines"
+              echo '```'; tail -n 5 "$f"; echo '```'
+              echo "Reports with an error: $(grep -c ' ERROR ' "$f" || true)"
+            done
+            if [ -f verify.log ]; then echo "### Checks"; echo '```'; cat verify.log; echo '```'; fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Hand the site to GitHub Pages
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v5
